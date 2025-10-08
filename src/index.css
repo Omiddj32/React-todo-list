@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+*,
+:after,
+:before {
+  border: 0 solid #f7f8f9;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+  font-family: "Archivo Black", "Vazirmatn", system-ui, -apple-system,
+    sans-serif;
+}
+
+.taskInfo {
+  max-width: 550px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h1 {
+  font-size: 2.4rem;
+}
+
+.tasks {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0.5rem 0;
+}
+
+.noTasks {
+  color: #636e72;
+  font-size: 1.1rem;
+}
+
+.taskList {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  padding: 1rem;
+  border: #b3babd 2px solid;
+  border-radius: 10px;
+}
+
+.taskSummary {
+  font-weight: 200;
+  font-family: sans-serif;
+  grid-row: 2;
+  grid-column: span 3;
+  margin-top: 1rem;
+  color: #636e72;
+}
+
+.deleteIcon {
+  cursor: pointer;
+  grid-column: end;
+  grid-row: 1;
+  width: 30px;
+  height: 30px;
+}
+
+.btn {
+  background-color: #0984e3;
+  color: #ffffff;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+.addTaskBtn {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border-radius: 30px;
+  transition: ease-in 0.5s;
+}
+
+.addTaskBtn:hover {
+  background-color: #086dbb;
+  scale: 1;
+}
+
+.taskInput {
+  border: 2px solid #636e72;
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+}
+
+.taskInput:focus {
+  outline: none;
+  border-color: #3088cc;
+}
+
+.newTaskForm {
+  width: 400px;
+  border: 3px solid gray;
+  padding: 1rem 1.5rem;
+  margin: 2rem auto;
+  display: flex;
+  /* z-index: 1; */
+  flex-direction: column;
+  inset: 0px;
+  gap: 0.5rem;
+}
+
+.formBtns {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.cancelBtn,
+.createBtn {
+  padding: 0.5rem;
+  width: fit-content;
+  font-weight: bold;
+  letter-spacing: 1.8px;
+  cursor: pointer;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  transition: ease-in 0.5s;
+}
+
+.createBtn:hover {
+  background-color: #1974ba;
+}
+
+.cancelBtn {
+  background: none;
+  color: #0984e3;
+}
+
+.cancelBtn:hover {
+  background-color: rgba(98, 175, 234, 0.32);
+  border-radius: 5px;
+}
